@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Projek - PT. Quantity Surveryor Indonesia</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/QSI/logoqsi.png" rel="icon">
+  <link href="assets/img/QSI/logoqsi.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="projects-page">
+
+  <div class="loading-container" id="loadingScreen">
+    <div class="logo-container">
+        <img src="assets/img/QSI/logoqsi.png" alt="Company Logo" class="logoload">
+        <div class="vertical-line"></div>
+        <div class="logo-text">Quantity Surveyor<br>Indonesia</div>
+    </div>
+    <div class="loading-text">Memuat...</div>
+    <div class="loading-bar">
+        <div class="loading-progress"></div>
+    </div>
+</div>
+
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <img src="assets/img/QSI/logoqsi.png" alt="PT. Quantity Surveyor Indonesia Logo">
+        <div>
+          <h1 class="sitename">PT. Quantity Surveyor Indonesia</h1>
+          <p class="tagline">Quantity Surveyor, Cost Engineering, Construction Consultants</p>
+        </div>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang Kami</a></li>
+          <li><a href="services.html">Pelayanan</a></li>
+          <li><a href="projects.html" class="active">Projek</a></li>
+          <li><a href="blog.html">Karir</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background" style="background-image: url(assets/img/page-title-bg.jpg);">
+      <div class="container position-relative">
+        <h1>Projek Kami</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="'index.html'">Beranda</a></li>
+            <li class="current">Projek</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+      <div class="container ">
+        <div class="container section-title">
+          <h3>Projek Kami</h3>
+          <p>Telusuri portofolio proyek-proyek yang telah kami selesaikan dengan standar kualitas terbaik.</p>
+        </div>
+
+        <div class="filter-controls">
+          <!-- Search Box -->
+          <div class="project-search" data-aos="fade-up">
+            <input type="text" id="project-search" class="form-control" placeholder="Cari projek...">
+            <button type="button"><i class="bi bi-search"></i></button>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="row justify-content-center">
+            <div class="col-lg-12">
+              <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+                <li data-filter="*" class="filter-active">Semua Projek</li>
+                <li data-filter=".filter-apartment">Apartemen</li>
+                <li data-filter=".filter-hotel">Hotel</li>
+                <li data-filter=".filter-hospital">Rumah Sakit</li>
+                <li data-filter=".filter-commercial">Bangunan Lainnya</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Additional Filters -->
+          <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="150">
+            <div class="col-md-3 filter-group">
+              <select id="year-select" class="form-select year-select">
+                <option value="">Filter Tahun</option>
+                <option value="2011">2011</option>
+                <option value="2012">2012</option>
+                <option value="2013">2013</option>
+                <option value="2014">2014</option>
+                <option value="2015">2015</option>
+                <option value="2016">2016</option>
+                <option value="2017">2017</option>
+                <option value="2018">2018</option>
+                <option value="2019">2019</option>
+                <option value="2020">2020</option>
+                <option value="2021">2021</option>
+                <option value="2022">2022</option>
+                <option value="2023">2023</option>
+                <option value="2024">2024</option>
+                <option value="2025">2025</option>
+              </select>
+            </div>
+            <div class="col-md-3 filter-group">
+              <select id="location-select" class="form-select location-select">
+                <option value="">Filter Lokasi</option>
+                <option value="Jakarta">Jakarta</option>
+                <option value="Bekasi">Bekasi</option>
+                <option value="Depok">Depok</option>
+                <option value="Tanggerang">Tanggerang</option>
+                <option value="Bandung">Bandung</option>
+                <option value="Pekanbaru">Pekanbaru</option>
+                <option value="Medan">Medan</option>
+                <option value="Lampung">Lampung</option>
+                <option value="Yogyakarta">Yogyakarta</option>
+              </select>
+            </div>
+            <div class="col-md-3 filter-group">
+              <select id="sort-select" class="form-select sort-select">
+                <option value="year-desc">Urutkan: Tahun (Terbaru)</option>
+                <option value="year-asc">Urutkan: Tahun (Terlama)</option>
+                <option value="name-asc">Urutkan: Nama (A-Z)</option>
+                <option value="name-desc">Urutkan: Nama (Z-A)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="no-projects">
+          <i class="bi bi-exclamation-circle" style="font-size: 3rem; color: #e03a3c;"></i>
+          <h4>Tidak ada projek yang ditemukan</h4>
+          <p>Coba gunakan filter yang berbeda atau kata kunci pencarian lainnya</p>
+        </div>
+
+        <div class="row gy-4 isotope-container projects-grid" data-aos="fade-up" data-aos-delay="200">
+
+          <!-- Grand Dhika City -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2013"
+            data-location="Bekasi" data-client="PT. Adhi Persada Properti">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img
+                  src="assets/img/proyek/gdhika.jpg"
+                  class="project-img img-fluid" alt="Grand Dhika City">
+                <div class="project-badge">Apartemen</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Grand Dhika City</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Bekasi</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2013</span>
+                </div>
+                <p class="client">Owner: PT. Adhi Persada Properti</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/gdhika.jpg"
+                    title="Grand Dhika City" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Grand Taman Melati -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2013"
+            data-location="Depok" data-client="PT. Adhi Persada Properti">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img
+                  src="assets/img/proyek/Apartemen Grand Taman Melati Margonda 2.jpg"
+                  class="project-img img-fluid" alt="Grand Taman Melati">
+                <div class="project-badge">Apartemen</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Grand Taman Melati</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Margonda, Depok</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2013</span>
+                </div>
+                <p class="client">Owner: PT. Adhi Persada Properti</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/Apartemen Grand Taman Melati Margonda 2.jpg"
+                    title="Grand Taman Melati" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Jakarta International Equestrian Park -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2016"
+            data-location="Jakarta" data-client="PT. Pulo Mas Jaya">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/equ.jpg" class="project-img img-fluid"
+                  alt="Jakarta International Equestrian Park">
+                <div class="project-badge">Komersial</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Jakarta International Equestrian Park</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jakarta Timur</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2016</span>
+                </div>
+                <p class="client">Owner: PT. Pulo Mas Jaya</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/equ.jpg"
+                    title="Jakarta International Equestrian Park" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Fave Hotel -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Pekanbaru" data-client="PT. Dwi Mandiri Indo Jaya">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img
+                  src="assets/img/proyek/fave.webp"
+                  class="project-img img-fluid" alt="Fave Hotel">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Fave Hotel</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Pekanbaru</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Dwi Mandiri Indo Jaya</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/fave.webp"
+                    title="Fave Hotel" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- One Tower -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2015"
+            data-location="Jakarta" data-client="PT. Hexabuana Tomanas">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/QSI/1t.png" class="project-img img-fluid" alt="One Tower">
+                <div class="project-badge">Komersial</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>One Tower</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jakarta</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2015</span>
+                </div>
+                <p class="client">Owner: PT. Hexabuana Tomanas</p>
+                <div class="project-actions">
+                  <a href="assets/img/projek/1t.png" title="One Tower" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Pesonna Tugu Yogyakarta -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Yogyakarta" data-client="PT. Pegadaian (Persero)">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/pesonna-hotel-1.jpg"
+                  class="project-img img-fluid" alt="Hotel Pesonna Tugu Yogyakarta">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Pesonna Tugu Yogyakarta</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Yogyakarta</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Pegadaian (Persero)</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/pesonna-hotel-1.jpg"
+                    title="Hotel Pesonna Tugu Yogyakarta" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Grand Dadap City -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2014"
+            data-location="Tanggerang" data-client="PT. Graha Cemerlang">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/dadap.jpg"
+                  class="project-img img-fluid" alt="Grand Dadap City">
+                <div class="project-badge">Apartemen</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Grand Dadap City</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Tanggerang</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Graha Cemerlang</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/dadap.jpg"
+                    title="Grand Dadap City" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Dyokara Apartemen -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2016"
+            data-location="Medan" data-client="PT. Dyokara Nusantara">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img
+                  src="assets/img/proyek/dyokara.jpeg"
+                  class="project-img img-fluid" alt="Dyokara Apartemen">
+                <div class="project-badge">Apartemen</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Dyokara Apartemen</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Medan</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2016</span>
+                </div>
+                <p class="client">Owner: PT. Dyokara Nusantara</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/dyokara.jpeg"
+                    title="Dyokara Apartemen" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Dave Apartemen -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2015"
+            data-location="Jakarta" data-client="PT. Diamond Citra Propertindo">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img
+                  src="assets/img/proyek/dave.jpg"
+                  class="project-img img-fluid" alt="Dave Apartemen">
+                <div class="project-badge">Apartemen</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Dave Apartemen</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jakarta</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2015</span>
+                </div>
+                <p class="client">Owner: PT. Diamond Citra Propertindo</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/dave.jpg"
+                    title="Dave Apartemen" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Condotel Lampung -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2013"
+            data-location="Lampung" data-client="PT. Bukit Berkat Propertindo">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/condotel.jpg"
+                  class="project-img img-fluid" alt="Condotel Lampung">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Condotel Lampung</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Lampung</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2013</span>
+                </div>
+                <p class="client">Owner: PT. Bukit Berkat Propertindo</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/condotel.jpg"
+                    title="Condotel Lampung" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Citra Dream Hotel -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2012"
+            data-location="Bandung" data-client="PT. Ciputra Astanagratia">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/citradream.jpg"
+                  class="project-img img-fluid" alt="Citra Dream Hotel">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Citra Dream Hotel</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Bandung</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2012</span>
+                </div>
+                <p class="client">Owner: PT. Ciputra Astanagratia</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/citradream.jpg"
+                    title="Citra Dream Hotel" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- RS Mandaya Royal Antasari -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hospital" data-year="2023"
+            data-location="Jakarta" data-client="PT. Ciputra Astanagratia">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/MandayaAntas-1.jpg"
+                  class="project-img img-fluid" alt="RS Mandaya Royal Antasari">
+                <div class="project-badge">Rumah Sakit</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>RS Mandaya Royal Antasari</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jakarta</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2023</span>
+                </div>
+                <p class="client">Owner: PT. Ciputra Astanagratia</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/MandayaAntas-1.jpg"
+                    title="RS Mandaya Royal Antasari" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- RS Siloam Ambon -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hospital" data-year="2015"
+            data-location="Ambon" data-client="PT. Karya Unggulan Gemilang">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/siloam.jpg"
+                  class="project-img img-fluid" alt="RS Siloam Ambon">
+                <div class="project-badge">Rumah Sakit</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>RS Siloam Ambon</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Ambon</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2015</span>
+                </div>
+                <p class="client">Owner: PT. Karya Unggulan Gemilang</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/siloam.jpg"
+                    title="RS Siloam Ambon" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Marriott  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2023"
+            data-location="Manado" data-client="">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/Hotel-Marriot.jpg"
+                  class="project-img img-fluid" alt="Hotel Marriott">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Marriott</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Manado</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2023</span>
+                </div>
+                <p class="client">Owner: PT. Bhineka Mancawisata</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/Hotel-Marriot.jpg"
+                    title="Hotel Marriott " data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- AFI Lebaksiu  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2021"
+            data-location="Tegal" data-client="">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/sepatu.png"
+                  class="project-img img-fluid" alt="AFI Lebaksiu">
+                <div class="project-badge">Pabrik Sepatu</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>AFI Lebaksiu</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Tegal</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2021</span>
+                </div>
+                <p class="client">Owner: PT. ADONIA FOOTWER INDONESIA</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/sepatu.png"
+                    title="AFI Lebaksiu " data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- AFI Indramayu  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2020"
+            data-location="Indramayu" data-client="PT. SUN BRIGHT LESTARI">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/IMG-20250516-WA0013.jpg "
+                  class="project-img img-fluid" alt="AFI Indramayu">
+                <div class="project-badge">Pabrik Sepatu</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>AFI Indramayu</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Indramayu</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2020</span>
+                </div>
+                <p class="client">Owner: PT. SUN BRIGHT LESTARI</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/IMG-20250516-WA0013.jpg "
+                    title="AFI Indramayu" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Bank Sulut Go  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2023"
+            data-location="Manado" data-client="PT.Bank Sulut Go">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/banksullut.webp"
+                  class="project-img img-fluid" alt="Bank Sulut Go">
+                <div class="project-badge">Bank</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Bank Sulut Go</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Manado</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2023</span>
+                </div>
+                <p class="client">Owner: PT.Bank Sulut Go</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/banksullut.webp"
+                    title="Bank Sulut Go" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- CLUBHOUSE GOLF BSB CITY  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2024"
+            data-location="Semarang" data-client="PT. AMAN RAGA GOLF ABADI">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/QSI/bsb.png"
+                  class="project-img img-fluid" alt="CLUBHOUSE GOLF BSB CITY">
+                <div class="project-badge">CLUBHOUSE</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>CLUBHOUSE GOLF BSB CITY</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Semarang</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2024</span>
+                </div>
+                <p class="client">Owner: PT. AMAN RAGA GOLF ABADI</p>
+                <div class="project-actions">
+                  <a href="assets/img/QSI/bsb.png"
+                    title="CLUBHOUSE GOLF BSB CITY" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Quest  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Sentul" data-client="PT Serumpun Lestari Sejahtera">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/Quest-Kondotel.jpg"
+                  class="project-img img-fluid" alt="Hotel Quest">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Quest</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Sentul</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT Serumpun Lestari Sejahtera</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/Quest-Kondotel.jpg"
+                    title="Hotel Quest" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Click Square  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2015"
+            data-location="Bandung" data-client="PT. Arta Bumi Gemilang">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/click.jpg"
+                  class="project-img img-fluid" alt="Click Square">
+                <div class="project-badge">Mall</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Click Square</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Bandung</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2015</span>
+                </div>
+                <p class="client">Owner: PT. Arta Bumi Gemilang</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/click.jpg"
+                    title="Click Square" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Indonesia Navi Club Pantai Mutiara  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2017"
+            data-location="Jakarta" data-client="PT Matahari Pantai Mutiara">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/navi.jpg"
+                  class="project-img img-fluid" alt="Indonesia Navi Club Pantai Mutiara">
+                <div class="project-badge">CLUBHOUSE</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Indonesia Navi Club Pantai Mutiara</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jakarta</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2017</span>
+                </div>
+                <p class="client">Owner: PT Matahari Pantai Mutiara</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/navi.jpg"
+                    title="Indonesia Navi Club Pantai Mutiara" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Thee Matic Mall & Budget Hotel  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial filter-hotel" data-year="2017"
+            data-location="Jawa Barat" data-client="Tekno Alpha Development">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/Foto-Malam-Thee-Matic-Mall.jpg"
+                  class="project-img img-fluid" alt="Thee Matic Mall & Budget Hotel">
+                <div class="project-badge">Mall & Budget Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Thee Matic Mall & Budget Hotel</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jawa Barat</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2017</span>
+                </div>
+                <p class="client">Owner: Tekno Alpha Development</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/Foto-Malam-Thee-Matic-Mall.jpg"
+                    title="Thee Matic Mall & Budget Hotel" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel WhizPrime  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2015"
+            data-location="Padang" data-client="PT Graha Amalia Pradhana">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/intiwhiz-balikpapan-_150331130738-176.jpg"
+                  class="project-img img-fluid" alt="Hotel WhizPrime">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel WhizPrime</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Padang </span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2015</span>
+                </div>
+                <p class="client">Owner: PT Graha Amalia Pradhana</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/intiwhiz-balikpapan-_150331130738-176.jpg"
+                    title="Hotel WhizPrime" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Universitas Guandarma Kampus"D"  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2013"
+            data-location="Depok" data-client="Yayasan Pendidikan Univ. Gunadarma">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/QSI/gundar.png"
+                  class="project-img img-fluid" alt="Universitas Guandarma Kampus -D-">
+                <div class="project-badge">Kampus</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Universitas Guandarma Kampus"D"</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Depok</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2013</span>
+                </div>
+                <p class="client">Owner: Yayasan Pendidikan Univ. Gunadarma</p>
+                <div class="project-actions">
+                  <a href="assets/img/QSI/gundar.png"
+                    title="Universitas Guandarma Kampus -D-" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel CitraDream  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2012"
+            data-location="Cirebon" data-client="PT CiputraAyutapradana">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/cdr.jpg"
+                  class="project-img img-fluid" alt="Hotel Citra Dream">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Citra Dream</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Cirebon</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2012</span>
+                </div>
+                <p class="client">Owner: PT CiputraAyutapradana</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/cdr.jpg"
+                    title="Hotel Citra Dream" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Apartement Grand Valore  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2014"
+            data-location="Bekasi" data-client="PT Interarts Graha Selaras">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/grande-valore-hotel-serviced.jpg"
+                  class="project-img img-fluid" alt="Apartement Grand Valore">
+                <div class="project-badge">Apartement</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Apartement Grand Valore</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Bekasi</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT Interarts Graha Selaras</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/grande-valore-hotel-serviced.jpg"
+                    title="Apartement Grand Valore" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Springhill Terrace Residence  -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2012"
+            data-location="Jakarta" data-client="PT Graha Cipta Propertindo">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/springhill.jpg"
+                  class="project-img img-fluid" alt="Springhill Terrace Residence">
+                <div class="project-badge">Apartement</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Springhill Terrace Residence</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Jakarta</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2012</span>
+                </div>
+                <p class="client">Owner: PT Graha Cipta Propertindo</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/springhill.jpg"
+                    title="Springhill Terrace Residence" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Apartement Taman Melati -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment" data-year="2013"
+            data-location="Sumedang" data-client="PT. Adhi Persada Properti">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img
+                  src="assets/img/proyek/taman-melati-apartement_l.jpg"
+                  class="project-img img-fluid" alt="Apartemen Taman Melati">
+                <div class="project-badge">Apartemen</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Apartemen Taman Melati</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i>Sumedang</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2013</span>
+                </div>
+                <p class="client">Owner: PT. Adhi Persada Properti</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/taman-melati-apartement_l.jpg"
+                    title="Apartemen Taman Melati" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Pesonna Gresik -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Gresik" data-client="PT. Pegadaian (Persero)">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/kahs.avif"
+                  class="project-img img-fluid" alt="Hotel Pesonna Gresik">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Pesonna Gresik</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Gresik</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Pegadaian (Persero)</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/kahs.avif"
+                    title="Hotel Pesonna Gresik" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Pesonna Lamongan -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Lamongan" data-client="PT. Pegadaian (Persero)">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/lamonganpes.jpg"
+                  class="project-img img-fluid" alt="Hotel Pesonna Lamongan">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Pesonna Lamongan</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Lamongan</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Pegadaian (Persero)</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/lamonganpes.jpg"
+                    title="Hotel Pesonna Lamongan" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Pesonna Semarang -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Semarang" data-client="PT. Pegadaian (Persero)">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/semarang.jpg"
+                  class="project-img img-fluid" alt="Hotel Pesonna Semarang">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Pesonna Semarang</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Semarang</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Pegadaian (Persero)</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/semarang.jpg"
+                    title="Hotel Pesonna Semarang" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Pesonna Pekalongan -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Pekalongan" data-client="PT. Pegadaian (Persero)">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/pekalonganpes.jpg"
+                  class="project-img img-fluid" alt="Hotel Pesonna Pekalongan">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Pesonna Pekalongan</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Pekalongan</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Pegadaian (Persero)</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/pekalonganpes.jpg"
+                    title="Hotel Pesonna Pekalongan" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Springhill Swiss Bel-Inn & Office -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-apartment filter-commercial" data-year="2012"
+            data-location="Tegal" data-client="PT Graha Cipta Propertindo">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/swissbel.jpg"
+                  class="project-img img-fluid" alt="Springhill Swiss Bel-Inn & Office">
+                <div class="project-badge">Apartement & Office</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Springhill Swiss Bel-Inn & Office</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Tegal</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2012</span>
+                </div>
+                <p class="client">Owner: PT Graha Cipta Propertindo</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/swissbel.jpg"
+                    title="Springhill Swiss Bel-Inn & Office" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- The Edge SuperBlock -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-commercial" data-year="2015"
+            data-location="Bandung" data-client=": PT Bangun Bumi Waluya">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/theedge.jpg"
+                  class="project-img img-fluid" alt="The Edge SuperBlock">
+                <div class="project-badge">SuperBlock</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>The Edge SuperBlock</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Bandung</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2015</span>
+                </div>
+                <p class="client">Owner: : PT Bangun Bumi Waluya</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/theedge.jpg"
+                    title="The Edge SuperBlock" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Pesonna Tegal -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Tegal" data-client="PT. Pegadaian (Persero)">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/pesonnahoteltegal_eksterior_1211385.jpg"
+                  class="project-img img-fluid" alt="Hotel Pesonna Tegal">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Pesonna Tegal</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Tegal</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT. Pegadaian (Persero)</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/pesonnahoteltegal_eksterior_1211385.jpg"
+                    title="Hotel Pesonna Tegal" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <!-- Hotel Brother Solo Baru -->
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-hotel" data-year="2014"
+            data-location="Tegal" data-client="PT Brother Graha Pratama">
+            <div class="project-card portfolio-content h-100">
+              <div class="project-img-container">
+                <img src="assets/img/proyek/hotbro.webp"
+                  class="project-img img-fluid" alt="Hotel Brother Solo Baru">
+                <div class="project-badge">Hotel</div>
+              </div>
+              <div class="project-overlay portfolio-info">
+                <h3>Hotel Brother Solo Baru</h3>
+                <div class="project-meta">
+                  <span class="location"><i class="bi bi-geo-alt"></i> Tegal</span>
+                  <span class="year"><i class="bi bi-calendar"></i> 2014</span>
+                </div>
+                <p class="client">Owner: PT Brother Graha Pratama</p>
+                <div class="project-actions">
+                  <a href="assets/img/proyek/hotbro.webp"
+                    title="Hotel Brother Solo Baru" data-gallery="portfolio-gallery"
+                    class="glightbox preview-link btn btn-sm btn-light"><i class="bi bi-zoom-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+
+        </div><!-- End Projects Container -->
+      </div>
+    </section><!-- End Projects Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/QSI/logoqsi.png" alt="Logo PT. Quantity Surveyor Indonesia">
+          </a>
+          <p class="mt-3">Konsultan konstruksi terpercaya yang berfokus pada manajemen biaya dan kesuksesan proyek Anda sejak tahun 2011.</p>
+          <div class="footer-contact pt-3">
+            <p>City Point Pondok Cabe Blok B2 No. 9</p>
+            <p>Jl. Pondok Cabe Raya Kav. 77 Pamulang, Tangerang Selatan 15418</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>(021) 22796756 / (021) 7442495</span></p>
+            <p><strong>Email:</strong> <span>qs_indonesia@yahoo.com</span></p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 footer-links">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="services.html">Layanan</a></li>
+            <li><a href="projects.html">Proyek</a></li>
+            <li><a href="career.html">Karir</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6 footer-links">
+          <h4>Layanan Utama</h4>
+          <ul>
+            <li><a href="#">Cost Planning & Engineering</a></li>
+            <li><a href="#">Quantity Surveying</a></li>
+            <li><a href="#">Cost Control Management</a></li>
+            <li><a href="#">Contract Management</a></li>
+            <li><a href="#">Tender/Contract Documentation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright text-center mt-4">
+      <p>© Copyright <strong>PT. Quantity Surveyor Indonesia</strong> <span id="current-year"></span>. All Rights Reserved</p>
+      <div class="credits">
+        <a href="kebijakan.html">Kebijakan Privasi</a> | <a href="sk.html">Syarat & Ketentuan</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Elements
+      const yearSelect = document.getElementById('year-select');
+      const locationSelect = document.getElementById('location-select');
+      const sortSelect = document.getElementById('sort-select');
+      const searchInput = document.getElementById('project-search');
+      const filterButtons = document.querySelectorAll('.portfolio-filters li');
+      const projectItems = document.querySelectorAll('.portfolio-item');
+      const noProjectsMessage = document.querySelector('.no-projects');
+      const projectsGrid = document.querySelector('.projects-grid');
+
+      // Filter function
+      function filterProjects() {
+        const selectedYear = yearSelect.value;
+        const selectedLocation = locationSelect.value;
+        const searchTerm = searchInput.value.toLowerCase();
+        const activeFilter = document.querySelector('.portfolio-filters li.filter-active').getAttribute('data-filter');
+
+        let visibleCount = 0;
+
+        projectItems.forEach(item => {
+          const itemYear = item.getAttribute('data-year');
+          const itemLocation = item.getAttribute('data-location');
+          const itemName = item.querySelector('h3').textContent.toLowerCase();
+          const itemCategory = item.classList.contains(activeFilter.replace('', '')) || activeFilter === '';
+
+          const yearMatch = selectedYear === '' || itemYear === selectedYear;
+          const locationMatch = selectedLocation === '' || itemLocation === selectedLocation;
+          const searchMatch = itemName.includes(searchTerm);
+          const filterMatch = activeFilter === '*' || item.classList.contains(activeFilter.replace('.', ''));
+
+          if (yearMatch && locationMatch && searchMatch && filterMatch) {
+            item.style.display = 'block';
+            visibleCount++;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        // Show/hide no projects message
+        if (visibleCount === 0) {
+          noProjectsMessage.style.display = 'block';
+        } else {
+          noProjectsMessage.style.display = 'none';
+        }
+
+        // Sort projects
+        sortProjects();
+      }
+
+      // Sort function
+      function sortProjects() {
+        const sortValue = sortSelect.value;
+        const itemsArray = Array.from(document.querySelectorAll('.portfolio-item[style="display: block;"]'));
+
+        itemsArray.sort((a, b) => {
+          if (sortValue === 'year-desc') {
+            return b.getAttribute('data-year') - a.getAttribute('data-year');
+          } else if (sortValue === 'year-asc') {
+            return a.getAttribute('data-year') - b.getAttribute('data-year');
+          } else if (sortValue === 'name-asc') {
+            return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);
+          } else if (sortValue === 'name-desc') {
+            return b.querySelector('h3').textContent.localeCompare(a.querySelector('h3').textContent);
+          }
+          return 0;
+        });
+
+        // Re-append sorted items
+        itemsArray.forEach(item => {
+          projectsGrid.appendChild(item);
+        });
+      }
+
+      // Event listeners
+      yearSelect.addEventListener('change', filterProjects);
+      locationSelect.addEventListener('change', filterProjects);
+      sortSelect.addEventListener('change', sortProjects);
+      searchInput.addEventListener('input', filterProjects);
+
+      // Filter buttons
+      filterButtons.forEach(button => {
+        button.addEventListener('click', function () {
+          // Remove active class from all buttons
+          filterButtons.forEach(btn => btn.classList.remove('filter-active'));
+          // Add active class to clicked button
+          this.classList.add('filter-active');
+          // Filter projects
+          filterProjects();
+        });
+      });
+
+      // Initialize
+      filterProjects();
+    });
+  </script>
+
+  <script>
+// Tunggu sampai seluruh konten selesai dimuat
+window.addEventListener('load', function() {
+    // Sembunyikan loading screen setelah 4 detik (bisa disesuaikan)
+    setTimeout(function() {
+        document.getElementById('loadingScreen').style.display = 'none';
+    }, 700);
+});
+</script>
+
+</body>
+
+</html>
